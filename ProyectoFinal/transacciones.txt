@@ -1,3 +1,0 @@
-Fecha y hora: 08/06/2026 18:30:04 | DNI: 40815575 | Nombre: Romero Diego Alejandro | Tipo: DEPOSITO | Moneda: Pesos | Monto: 55000 | Saldo actual: 55000
-Fecha y hora: 08/06/2026 18:30:48 | DNI: 40815575 | Nombre: Romero Diego Alejandro | Tipo: EXTRACCION | Moneda: Pesos | Monto: 30000 | Saldo actual: 25000
-Fecha y hora: 08/06/2026 18:31:34 | DNI: 40815575 | Nombre: Romero Diego Alejandro | Tipo: DEPOSITO | Moneda: Dolares | Monto: 1200 | Saldo actual: 1200
